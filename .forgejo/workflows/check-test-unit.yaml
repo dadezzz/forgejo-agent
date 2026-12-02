@@ -5,7 +5,7 @@ concurrency:
 jobs:
   check:
     container:
-      image: git.zarantonello.dev/infra/ci-pnpm:v2026.11.26.1@sha256:bc2104d05e2ce9079d191f6c27d078cd107dc98e8ff0e4030083c9c1d27a8f16
+      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.01.1@sha256:3adad63c22019b498675ea3e57aa690f69fdccd10d3e397a5677352199d20aac
       volumes:
         - forgejo-runner-cache-pnpm:/usr/local/pnpm/store
     name: Run unit tests
