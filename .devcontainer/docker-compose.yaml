@@ -26,7 +26,7 @@ services:
     environment:
       FORGEJO__security__INSTALL_LOCK: true
       FORGEJO__server__ROOT_URL: http://forgejo:3000/
-    image: codeberg.org/forgejo/forgejo:17.0.2-rootless@sha256:39362ab93a94c0c9b8b330d2a877ddbb3f02fa8c0cba1b8d686d437b39f36a04
+    image: codeberg.org/forgejo/forgejo:17.0.3-rootless@sha256:e35dcbe7539384afe5e90c42bb2a59c03763cfd971c0e4c46691638fc9415bcd
     ports:
       - 3000:3000
     volumes:
@@ -34,7 +34,7 @@ services:
 
   workspace:
     entrypoint: sleep infinity
-    image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.09.1@sha256:2be635202c5a3f9d2e8d572617709debcfcf33e06c53f0c237c8435e2a0641bc
+    image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.10.1@sha256:0eeffaa4a9ea243e9793201407951eebb12a5b51e69c95a452d5ae5de3f53554
     volumes:
       - ..:/workspace:z,cached
       - pnpm-cache:/usr/local/pnpm/store
