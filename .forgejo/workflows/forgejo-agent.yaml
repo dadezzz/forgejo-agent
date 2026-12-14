@@ -1,7 +1,7 @@
 jobs:
   respond:
     container:
-      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.11.1@sha256:d2aa92d4cd90747a1b3605c88f000fc68c183e476527ad647211f6e3b85480f0
+      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.13.1@sha256:bd8ddec9e8c202e7b5cfe4840a0b18379b90475dd50bc47d971d1412dd028656
       # The composite action in action.yaml can save the binary to speed up
       # subsequent runs.
       volumes:
@@ -26,7 +26,7 @@ jobs:
           ${{ vars.PI_SETTINGS_JSON }}
           EOF
       - name: Generate response
-        uses: https://git.zarantonello.dev/projects/forgejo-agent@da58449f619b637cacef9934a1e1f6c69a7d1f4f # v1.11.32
+        uses: https://git.zarantonello.dev/projects/forgejo-agent@928ebeb868efefa860a4b07e2d3966f986e6919e # v1.11.33
         with:
           auth-token: ${{ secrets.CI_BOT_TOKEN }}
           auth-username: ci-bot
