@@ -5,7 +5,7 @@ concurrency:
 jobs:
   build:
     container:
-      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.19.1@sha256:f02c683d235569d92dd858adffc860a07088935609fb401bb7da77086651bc36
+      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.20.1@sha256:14cd5a9ebec5462313207a130678b7cbde397170c65e57103ee06322d439461d
       volumes:
         - forgejo-runner-cache-pnpm:/usr/local/pnpm/store
     name: Build the executable
