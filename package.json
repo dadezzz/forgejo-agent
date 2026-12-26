@@ -18,7 +18,7 @@
     "typebox": "1.4.11"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "26.6.12",
     "rolldown": "1.5.1",
     "typescript": "7.1.2",
