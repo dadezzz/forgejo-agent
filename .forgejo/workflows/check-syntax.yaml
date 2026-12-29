@@ -5,7 +5,7 @@ concurrency:
 jobs:
   check:
     container:
-      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.21.1@sha256:b744d7009b40a5316c0b93e854d5374979473d8bcd061b7eeda159108fc3398b
+      image: git.zarantonello.dev/infra/ci-pnpm:v2026.12.28.1@sha256:8b83b74ba4cc27ca829d9d589b4f9815d4fdbfd0bd27c659c06f28053acb5e66
       volumes:
         - forgejo-runner-cache-pnpm:/usr/local/pnpm/store
     name: Checks with static tools
